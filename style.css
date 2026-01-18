@@ -1,0 +1,11 @@
+body {
+  background-color: old red;
+}
+.box {
+  background-color: pink;
+  width: 800px;
+  padding: 20px;
+  margin: 70px auto;
+  border: 2px solid black;
+}
+  
